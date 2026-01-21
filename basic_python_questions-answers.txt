@@ -1,0 +1,144 @@
+Name: Matrika Dhamala
+Task: Python Basic questions Answers  – Task 1
+Q no. 1.=> OOP is like building with LEGO blocks. Each LEGO piece (object) has its own shape, color, and purpose. You combine these pieces to build something bigger (a program).
+OOP organizes code into objects that contain both data,  like attributes/properties,  and actions like methods/functions
+Key ideas in OOP:
+-object:  Things you work with
+-Class: Blueprints for creating objects
+-Encapsulation: Keeping data and methods together, hiding internal details
+-Inheritance: Creating new classes based on existing ones 
+-Polymorphism: Same action can work differently for different objects
+-Abstraction: Hiding Implementation Details and showing essential details only 
+
+Q no. 2.=> 
+             OOP	                                                Procedural Programming
+Organizes code around objects	                               Organizes code around functions
+Data and functions are bundled together	                       Data and functions are separate
+Uses classes and objects	                                   Uses functions and data structures
+Focuses on what objects are and what they do	               Focuses on steps to solve a problem
+Real-world modeling (Car, Person, Bank)	                       Step-by-step instructions (recipe)
+Easier to manage for large, complex programs	               Simpler for small, straightforward programs
+Example: A "Student" object with data (name, grade)            Example: Separate data (student_name) and functions (study(), takeTest())
+and actions (study, takeTest)	
+
+Procedural: Like following a recipe - do step 1, step 2, step 3
+
+OOP: Like a restaurant kitchen - Chef (object) has ingredients (data) and skills (methods), Waiter (object) takes orders, etc.
+
+Q no. 3=> 
+Basic Data Types 
+int - Whole numbers: 5, -10, 1000
+float - Decimal numbers: 3.14, -0.5, 2.0
+str - Text/strings: "hello", 'Python', "123"
+bool - True/False: True, False
+None - Represents "nothing" or "empty": None
+
+Data Structures 
+List - Ordered, changeable, allows duplicates
+fruits = ["apple", "banana", "cherry"]
+Tuple - Ordered, unchangeable, allows duplicates
+colors = ("red", "green", "blue")
+Dictionary - Key-value pairs, unordered, changeable
+person = {"name": "John", "age": 25, "city": "New York"}
+Set - Unordered, no duplicates, changeable
+vowels = {'a', 'e', 'i', 'o', 'u'}
+
+
+Q no. 4=> 
+Conditional Statements: Making decisions in code - "If this happens, do that. Otherwise, do something else."
+Types:
+1. if - Do something only if condition is True
+       if age >= 18:
+          print("You can marry")
+2. if-else - Choose between two options
+      if score >= 50:
+         print("Pass")
+      else:
+         print("Fail")
+3. if-elif-else - Choose between multiple options
+    if grade >= 90:
+       print("A")
+    elif grade >= 80:
+         print("B")
+    elif grade >= 70:
+         print("C")
+    else:
+        print("Fail")
+
+
+Q no. 5=> 
+Loops in Python: Doing something repeatedly without writing the same code multiple times.
+1. for loop - When you know how many times to repeat
+# This will print numbers from 1 to 5
+for i in range(1, 6):
+    print(i)
+
+# Here we will  through each item in a list
+fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(f"I like {fruit}")
+
+2. while loop - Repeat as long as condition is True
+# Count from 1 to 5
+count = 1
+while count <= 5:
+    print(count)
+    count += 1  # Add 1 to count
+
+# Keep asking until correct answer
+password = ""
+while password != "secret":
+    password = input("Enter password: ")
+
+Q no. 6=> 
+Functions in Python: A reusable block of code with a name. Like a kitchen appliance (toaster) - you put bread in (input), it toasts (process), gives toast back (output).
+
+Why we use them:
+Avoid repetition - Write once, use many times
+Organize code - Break big problems into small pieces
+Easy to fix - Change in one place, affects everywhere
+Reusability - Use the same function in different programs
+Parts of a function:
+def - Keyword to define function
+greet - Function name
+(name) - Parameter (input)
+"""docstring""" - Description of function
+return - Sends result back
+
+Example : 
+def add(a, b):
+    return a + b
+
+result = add(2, 3)
+print(result)
+
+Q no. 7=> 
+Class vs Object
+Class = Blueprint (house plans on paper)    
+Object = Actual house (built from the blueprint)
+Note: One class can create many objects
+Key Differences:
+        Class	                                                      Object
+Blueprint/Template	                                         Actual instance or thing
+Definition of what something is	                             Real example of that thing
+Created once with class keyword	                             Created many times from class
+Doesn't use memory until object is made	                     Uses memory to store actual data
+Has attributes and methods	                                 Has actual values for those attributes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
